@@ -1,5 +1,9 @@
 # Easy-Guide    
-A Simple Smart Phonebased Guiding System for Visually Impaired People    
+A Simple Smart Phonebased Guiding System for Visually Impaired People   
+    
+<p align="center">
+  <img src="https://github.com/SunnerLi/Vivian/blob/master/img/introduction.png"/>
+</p> 
     
 Abstract    
 -----------------------    
