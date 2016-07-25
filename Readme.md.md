@@ -23,3 +23,8 @@ Contributor
 [ Sunner Li ](https://github.com/SunnerLi) - partner    
 [ Tim Yang ](https://github.com/sun52525252) - partner    
 [ Danny Huang ](https://github.com/DannyHuangXD) - partner    
+    
+    
+License    
+-----------------------    
+This project isn't open source.    
